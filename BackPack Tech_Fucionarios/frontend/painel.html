@@ -1,0 +1,164 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Painel Administrativo | BackPack Tech</title>
+    <link rel="stylesheet" href="css/painel.css">
+</head>
+<body><script src="js/menu.js"></script>
+
+    <aside class="sidebar">
+
+        <div class="logo">
+            BackPack <span>Tech</span>
+        </div>
+
+        <p class="menu-title">MENU PRINCIPAL</p>
+
+        <nav>
+            <a href="painel.html" class="menu-item">▦ Painel</a>
+            <a href="produtos.html" class="menu-item">▣ Produtos</a>
+            <a href="categorias.html" class="menu-item">▤ Categorias</a>
+            <a href="fornecedores.html" class="menu-item">♧ Fornecedores</a>
+            <a href="estoque.html" class="menu-item">▥ Estoque</a>
+            <a href="pedidos.html" class="menu-item">🛒 Pedidos</a>
+            <a href="entregas.html" class="menu-item">▣ Entregas</a>
+            <a href="funcionarios.html" class="menu-item">♙ Funcionários</a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <a href="login.html" class="logout">
+                ⇦ Sair do sistema
+            </a>
+        </div>
+
+    </aside>
+
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <h2>Painel administrativo</h2>
+                <p>Bem-vindo ao gerenciamento da BackPack Tech.</p>
+            </div>
+
+            <div class="user-info">
+                <div class="user-avatar">F</div>
+                <div>
+                    <strong>Funcionário</strong>
+                    <small>Administrador</small>
+                </div>
+            </div>
+        </header>
+
+        <section class="dashboard">
+
+            <h3>Visão geral</h3>
+            <p class="section-description">
+                Confira os principais dados da sua loja.
+            </p>
+
+            <div class="cards">
+
+                <div class="card">
+                    <div class="card-icon">▣</div>
+                    <p>Total de produtos</p>
+                    <h2>120</h2>
+                    <small>Produtos cadastrados</small>
+                </div>
+
+                <div class="card">
+                    <div class="card-icon">🛒</div>
+                    <p>Total de pedidos</p>
+                    <h2>48</h2>
+                    <small>Pedidos registrados</small>
+                </div>
+
+                <div class="card">
+                    <div class="card-icon">♙</div>
+                    <p>Total de clientes</p>
+                    <h2>86</h2>
+                    <small>Clientes cadastrados</small>
+                </div>
+
+                <div class="card">
+                    <div class="card-icon">♧</div>
+                    <p>Funcionários</p>
+                    <h2>5</h2>
+                    <small>Funcionários cadastrados</small>
+                </div>
+
+            </div>
+
+            <section class="orders-section">
+
+                <div class="orders-header">
+                    <div>
+                        <h3>Pedidos recentes</h3>
+                        <p>Acompanhe os últimos pedidos realizados.</p>
+                    </div>
+                </div>
+
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Pedido</th>
+                                <th>Cliente</th>
+                                <th>Produto</th>
+                                <th>Valor</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <td>#001</td>
+                                <td>João Silva</td>
+                                <td>Windows 11 Pro</td>
+                                <td>R$ 89,90</td>
+                                <td><span class="status approved">Concluído</span></td>
+                            </tr>
+
+                            <tr>
+                                <td>#002</td>
+                                <td>Maria Santos</td>
+                                <td>Antivírus</td>
+                                <td>R$ 59,90</td>
+                                <td><span class="status pending">Pendente</span></td>
+                            </tr>
+
+                            <tr>
+                                <td>#003</td>
+                                <td>Pedro Costa</td>
+                                <td>Microsoft Office</td>
+                                <td>R$ 129,90</td>
+                                <td><span class="status approved">Concluído</span></td>
+                            </tr>
+
+                            <tr>
+                                <td>#004</td>
+                                <td>Ana Oliveira</td>
+                                <td>Windows 11 Pro</td>
+                                <td>R$ 89,90</td>
+                                <td><span class="status canceled">Cancelado</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+            </section>
+
+        </section>
+
+        <footer>
+            © 2026 BackPack Tech - Área administrativa
+        </footer>
+
+    </main>
+
+    <script src="js/menu.js"></script>
+</body>
+</html>

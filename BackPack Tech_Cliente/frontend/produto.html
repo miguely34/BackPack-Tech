@@ -1,0 +1,206 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Detalhes do Produto | BackPack Tech</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/produtos.css">
+    <link rel="stylesheet" href="css/produto-detalhe.css">
+</head>
+
+<body>
+
+    <!-- CABEÇALHO -->
+    <header class="catalogo-header">
+
+        <a href="index.html" class="catalogo-logo">
+            BackPack <span>Tech</span>
+        </a>
+
+        <nav class="catalogo-nav">
+            <a href="index.html">Início</a>
+            <a href="produtos.html" class="nav-ativo">Produtos</a>
+        </nav>
+
+        <div class="catalogo-acoes">
+
+            <a href="login.html" class="catalogo-entrar">Entrar</a>
+
+            <a href="carrinho.html" class="catalogo-carrinho">
+                🛒 Carrinho
+            </a>
+
+        </div>
+
+    </header>
+
+
+    <!-- CONTEÚDO -->
+    <main class="detalhe-main">
+
+        <!-- CAMINHO DE NAVEGAÇÃO -->
+        <div class="detalhe-breadcrumb">
+
+            <a href="index.html">Início</a>
+
+            <span> / </span>
+
+            <a href="produtos.html">Produtos</a>
+
+            <span> / </span>
+
+            <span id="breadcrumbProduto">Detalhes do produto</span>
+
+        </div>
+
+
+        <!-- PRODUTO -->
+        <section class="detalhe-produto">
+
+            <!-- IMAGEM -->
+            <div class="detalhe-imagem">
+
+                <div class="detalhe-imagem-conteudo">
+
+                    <img
+                        id="imagemProduto"
+                        src=""
+                        alt="Imagem do software"
+                    >
+
+                </div>
+
+            </div>
+
+
+            <!-- INFORMAÇÕES -->
+            <div class="detalhe-informacoes">
+
+                <span class="detalhe-categoria" id="categoriaProduto">
+                    SOFTWARE
+                </span>
+
+                <h1 id="nomeProduto">Carregando produto...</h1>
+
+                <p class="detalhe-descricao" id="descricaoProduto">
+                    Aguarde enquanto carregamos as informações.
+                </p>
+
+
+                <!-- PREÇO -->
+                <div class="detalhe-preco">
+
+                    <span id="precoProduto">R$ 0,00</span>
+
+                </div>
+
+
+                <!-- INFORMAÇÕES DA LICENÇA -->
+                <div class="detalhe-caracteristicas">
+
+                    <div class="caracteristica">
+
+                        <span class="caracteristica-icone">✓</span>
+
+                        <p>Produto digital</p>
+
+                    </div>
+
+                    <div class="caracteristica">
+
+                        <span class="caracteristica-icone">✓</span>
+
+                        <p>Entrega digital</p>
+
+                    </div>
+
+                    <div class="caracteristica">
+
+                        <span class="caracteristica-icone">✓</span>
+
+                        <p>Instruções de ativação</p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- QUANTIDADE -->
+                <div class="detalhe-quantidade">
+
+                    <label for="quantidadeProduto">Quantidade:</label>
+
+                    <div class="quantidade-controle">
+
+                        <button type="button" id="diminuirQuantidade">
+                            −
+                        </button>
+
+                        <input
+                            type="number"
+                            id="quantidadeProduto"
+                            value="1"
+                            min="1"
+                            max="10"
+                        >
+
+                        <button type="button" id="aumentarQuantidade">
+                            +
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <!-- BOTÃO -->
+   <button id="btnAdicionarCarrinho"
+        onclick="adicionarCarrinho(produto.id)">
+    Adicionar ao carrinho
+</button>
+
+
+                <p class="detalhe-aviso">
+
+                🔒 Compra segura e disponibilização digital após confirmação do pagamento.
+
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- DESCRIÇÃO COMPLETA -->
+        <section class="detalhe-descricao-completa">
+
+            <h2>Sobre este <span>software</span></h2>
+
+            <p id="descricaoCompleta">
+                Informações detalhadas sobre o produto.
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <!-- RODAPÉ -->
+    <footer class="catalogo-footer">
+
+        <p>© 2026 BackPack Tech. Todos os direitos reservados.</p>
+
+        <a href="produtos.html">Voltar ao catálogo</a>
+
+    </footer>
+
+
+    <script src="js/produto-detalhe.js"></script>
+
+</body>
+</html>

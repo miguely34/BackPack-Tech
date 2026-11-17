@@ -1,0 +1,154 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Catálogo de Softwares | BackPack Tech</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/produtos.css">
+</head>
+
+<body>
+
+    <!-- CABEÇALHO -->
+    <header class="catalogo-header">
+
+        <a href="index.html" class="catalogo-logo">
+            BackPack <span>Tech</span>
+        </a>
+
+        <nav class="catalogo-nav">
+
+            <a href="index.html">Início</a>
+            <a href="produtos.html" class="nav-ativo">Produtos</a>
+
+        </nav>
+
+        <div class="catalogo-acoes">
+
+            <a href="login.html" class="catalogo-entrar">Entrar</a>
+
+            <a href="carrinho.html" class="catalogo-carrinho">
+                🛒 Carrinho
+            </a>
+
+        </div>
+
+    </header>
+
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main class="catalogo-main">
+
+        <!-- CABEÇALHO DO CATÁLOGO -->
+        <section class="catalogo-banner">
+
+            <p class="subtitulo">BACKPACK TECH / CATÁLOGO</p>
+
+            <h1>
+                Explore nossos <span>softwares.</span>
+            </h1>
+
+            <p>
+                Encontre licenças digitais, ferramentas e soluções
+                para o seu computador.
+            </p>
+
+        </section>
+
+
+        <!-- PESQUISA E FILTROS -->
+        <section class="catalogo-filtros">
+
+            <div class="catalogo-busca">
+
+                <span>⌕</span>
+
+                <input
+                    type="search"
+                    id="pesquisaProduto"
+                    placeholder="Buscar software..."
+                >
+
+            </div>
+
+            <select id="filtroCategoria">
+
+                <option value="todos">Todas as categorias</option>
+                <option value="windows">Windows</option>
+                <option value="antivirus">Antivírus</option>
+                <option value="produtividade">Produtividade</option>
+                <option value="design">Design e edição</option>
+                <option value="engenharia">Engenharia</option>
+                <option value="utilitarios">Utilitários</option>
+
+            </select>
+
+            <select id="ordenacaoProduto">
+
+                <option value="padrao">Ordenar por</option>
+                <option value="menor-preco">Menor preço</option>
+                <option value="maior-preco">Maior preço</option>
+                <option value="nome">Nome A-Z</option>
+
+            </select>
+
+        </section>
+
+
+        <!-- INFORMAÇÕES DOS PRODUTOS -->
+        <section class="catalogo-listagem">
+
+            <div class="catalogo-titulo">
+
+                <h2>Todos os softwares</h2>
+
+                <p id="quantidadeProdutos">
+                    Explore nosso catálogo
+                </p>
+
+            </div>
+
+
+            <!-- GRID DOS PRODUTOS -->
+            <div class="produtos-grid" id="produtosGrid">
+
+                <!-- Os produtos serão carregados pelo JavaScript -->
+
+            </div>
+
+
+            <!-- MENSAGEM CASO NÃO ENCONTRE -->
+            <div class="produtos-vazio" id="produtosVazio">
+
+                <h3>Nenhum software encontrado</h3>
+
+                <p>
+                    Tente buscar por outro nome ou categoria.
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- RODAPÉ -->
+    <footer class="catalogo-footer">
+
+        <p>© 2026 BackPack Tech. Todos os direitos reservados.</p>
+
+        <a href="index.html">Voltar para a loja</a>
+
+    </footer>
+
+
+    <script src="js/produtos.js"></script>
+
+</body>
+</html>

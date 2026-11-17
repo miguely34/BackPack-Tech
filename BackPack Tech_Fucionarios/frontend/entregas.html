@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Entregas - BackPack Tech</title>
+    <link rel="stylesheet" href="css/entregas.css">
+</head>
+<body>
+
+    <aside class="sidebar">
+
+        <div class="logo">
+            BackPack <span>Tech</span>
+        </div>
+
+        <p class="menu-title">MENU PRINCIPAL</p>
+
+        <nav>
+            <a href="painel.html" class="menu-item">▦ Painel</a>
+            <a href="produtos.html" class="menu-item">▣ Produtos</a>
+            <a href="categorias.html" class="menu-item">▤ Categorias</a>
+            <a href="fornecedores.html" class="menu-item">♧ Fornecedores</a>
+            <a href="estoque.html" class="menu-item">▥ Estoque</a>
+            <a href="pedidos.html" class="menu-item">🛒 Pedidos</a>
+            <a href="entregas.html" class="menu-item">▣ Entregas</a>
+            <a href="funcionarios.html" class="menu-item">♙ Funcionários</a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <a href="login.html" class="logout">⇦ Sair do sistema</a>
+        </div>
+
+    </aside>
+
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <h2>Gerenciamento de entregas</h2>
+                <p>Acompanhe as entregas e atribua os entregadores.</p>
+            </div>
+
+            <div class="user-info">
+                <div class="user-avatar">F</div>
+                <div>
+                    <strong>Funcionário</strong>
+                    <small>Administrador</small>
+                </div>
+            </div>
+        </header>
+
+        <section class="dashboard">
+
+            <section class="cards">
+
+                <div class="card">
+                    <h3>Total de entregas</h3>
+                    <p id="totalEntregas">0</p>
+                </div>
+
+                <div class="card">
+                    <h3>Aguardando envio</h3>
+                    <p id="aguardandoEnvio">0</p>
+                </div>
+
+                <div class="card">
+                    <h3>Em rota</h3>
+                    <p id="emRota">0</p>
+                </div>
+
+                <div class="card">
+                    <h3>Entregues</h3>
+                    <p id="entregues">0</p>
+                </div>
+
+            </section>
+
+            <section class="content-box">
+
+                <div class="section-header">
+                    <h2>Lista de entregas</h2>
+                </div>
+
+                <div class="filters">
+                    <input
+                        type="text"
+                        id="pesquisaEntrega"
+                        placeholder="Pesquisar por entrega, pedido ou cliente..."
+                    >
+
+                    <select id="filtroStatus">
+                        <option value="">Todas as entregas</option>
+                        <option value="Aguardando envio">Aguardando envio</option>
+                        <option value="Em rota">Em rota</option>
+                        <option value="Entregue">Entregue</option>
+                        <option value="Cancelada">Cancelada</option>
+                    </select>
+                </div>
+
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Entrega</th>
+                                <th>Pedido</th>
+                                <th>Cliente</th>
+                                <th>Endereço</th>
+                                <th>Entregador</th>
+                                <th>Previsão</th>
+                                <th>Status</th>
+                                <th>Ações</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="listaEntregas"></tbody>
+                    </table>
+                </div>
+
+            </section>
+
+        </section>
+
+        <footer>
+            © 2026 BackPack Tech - Área administrativa
+        </footer>
+
+    </main>
+
+    <!-- JANELA DE DETALHES -->
+
+    <div class="modal" id="modalEntrega">
+
+        <div class="modal-content">
+
+            <div class="modal-header">
+                <h3 id="tituloModal">Entrega</h3>
+                <button type="button" id="fecharModal" class="btn-close">&times;</button>
+            </div>
+
+            <form id="formEntrega">
+
+                <p class="info"><strong>Pedido:</strong> <span id="infoPedido"></span></p>
+                <p class="info"><strong>Cliente:</strong> <span id="infoCliente"></span></p>
+                <p class="info"><strong>Endereço:</strong> <span id="infoEndereco"></span></p>
+                <p class="info"><strong>Previsão:</strong> <span id="infoPrevisao"></span></p>
+
+                <label for="entregador">Entregador</label>
+                <select id="entregador"></select>
+
+                <label for="statusEntrega">Status da entrega</label>
+                <select id="statusEntrega">
+                    <option value="Aguardando envio">Aguardando envio</option>
+                    <option value="Em rota">Em rota</option>
+                    <option value="Entregue">Entregue</option>
+                    <option value="Cancelada">Cancelada</option>
+                </select>
+
+                <div class="modal-actions">
+                    <button type="button" id="cancelar" class="btn-cancel">
+                        Cancelar
+                    </button>
+
+                    <button type="submit" class="btn-save">
+                        Salvar alterações
+                    </button>
+                </div>
+
+            </form>
+
+        </div>
+
+    </div>
+
+    <script src="js/menu.js"></script>
+    <script src="js/entregas.js"></script>
+</body>
+</html>

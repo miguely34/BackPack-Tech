@@ -1,0 +1,81 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carrinho | BackPack Tech</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/carrinho.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="container header-content">
+
+            <a href="index.html" class="logo">
+                BackPack <span>Tech</span>
+            </a>
+
+            <nav class="nav">
+                <a href="index.html">Início</a>
+                <a href="produtos.html">Produtos</a>
+                <a href="carrinho.html" class="active">Carrinho</a>
+                <a href="login.html">Minha conta</a>
+            </nav>
+
+        </div>
+    </header>
+
+    <main class="carrinho-container">
+
+        <h1>Meu carrinho</h1>
+        <p class="subtitulo">Confira os produtos selecionados.</p>
+
+        <div class="carrinho-layout">
+
+            <section class="carrinho-produtos">
+                <div id="lista-carrinho">
+                    <!-- Os produtos serão carregados pelo JavaScript -->
+                </div>
+            </section>
+
+            <aside class="resumo-compra">
+
+                <h2>Resumo da compra</h2>
+
+                <div class="resumo-linha">
+                    <span>Subtotal</span>
+                    <span id="subtotal">R$ 0,00</span>
+                </div>
+
+                <div class="resumo-linha">
+                    <span>Desconto</span>
+                    <span>R$ 0,00</span>
+                </div>
+
+                <div class="resumo-linha total">
+                    <span>Total</span>
+                    <span id="total">R$ 0,00</span>
+                </div>
+
+                <button id="btn-finalizar" class="btn-finalizar">
+                    Finalizar compra
+                </button>
+
+                <a href="produtos.html" class="continuar-comprando">
+                    Continuar comprando
+                </a>
+
+            </aside>
+
+        </div>
+
+    </main>
+
+    <script src="js/carrinho.js"></script>
+
+</body>
+</html>

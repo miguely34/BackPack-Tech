@@ -1,0 +1,145 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Finalizar compra | BackPack Tech</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/checkout.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="container header-content">
+
+            <a href="index.html" class="logo">
+                BackPack <span>Tech</span>
+            </a>
+
+            <nav class="nav">
+                <a href="index.html">Início</a>
+                <a href="produtos.html">Produtos</a>
+                <a href="carrinho.html">Carrinho</a>
+                <a href="login.html">Minha conta</a>
+            </nav>
+
+        </div>
+    </header>
+
+    <main class="checkout-container">
+
+        <h1>Finalizar compra</h1>
+        <p class="checkout-subtitulo">
+            Confira seu pedido e informe seus dados para continuar.
+        </p>
+
+        <div id="checkout-vazio" class="checkout-vazio" hidden>
+            <h2>Nenhum produto no pedido</h2>
+            <p>Adicione produtos ao carrinho antes de finalizar sua compra.</p>
+            <a href="produtos.html">Ver produtos</a>
+        </div>
+
+        <div id="checkout-conteudo" class="checkout-layout">
+
+            <section class="checkout-formulario">
+
+                <form id="form-checkout">
+
+                    <div class="checkout-card">
+                        <h2>1. Dados do cliente</h2>
+
+                        <div class="campo">
+                            <label for="nome">Nome completo</label>
+                            <input type="text" id="nome" required
+                                placeholder="Digite seu nome completo">
+                        </div>
+
+                        <div class="campo">
+                            <label for="email">E-mail</label>
+                            <input type="email" id="email" required
+                                placeholder="seuemail@exemplo.com">
+                        </div>
+
+                        <div class="campos-duplos">
+
+                            <div class="campo">
+                                <label for="cpf">CPF</label>
+                                <input type="text" id="cpf" required
+                                    placeholder="000.000.000-00"
+                                    maxlength="14">
+                            </div>
+
+                            <div class="campo">
+                                <label for="telefone">Telefone</label>
+                                <input type="tel" id="telefone" required
+                                    placeholder="(00) 00000-0000">
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <div class="checkout-card">
+                        <h2>2. Forma de pagamento</h2>
+
+                        <label class="opcao-pagamento">
+                            <input type="radio" name="pagamento"
+                                value="pix" required>
+                            <span>
+                                <strong>PIX</strong>
+                                <small>Pagamento instantâneo</small>
+                            </span>
+                        </label>
+
+                        <label class="opcao-pagamento">
+                            <input type="radio" name="pagamento"
+                                value="cartao">
+                            <span>
+                                <strong>Cartão de crédito</strong>
+                                <small>Pagamento com cartão</small>
+                            </span>
+                        </label>
+
+                        <p class="aviso-pagamento">
+                            Nesta versão, as opções são demonstrativas.
+                            Nenhum pagamento real será realizado.
+                        </p>
+                    </div>
+
+                    <button type="submit" class="btn-confirmar">
+                        Confirmar pedido
+                    </button>
+
+                </form>
+
+            </section>
+
+            <aside class="checkout-resumo">
+
+                <h2>Resumo do pedido</h2>
+
+                <div id="checkout-produtos"></div>
+
+                <div class="checkout-total">
+                    <span>Total</span>
+                    <strong id="checkout-total">R$ 0,00</strong>
+                </div>
+
+                <a href="carrinho.html" class="voltar-carrinho">
+                    Voltar ao carrinho
+                </a>
+
+            </aside>
+
+        </div>
+
+    </main>
+
+    <script src="js/checkout.js"></script>
+
+</body>
+</html>
